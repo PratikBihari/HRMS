@@ -1,0 +1,29 @@
+# Environments & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / Backend
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+backend/ydm_hrms.db
+backend/*.db
+backend/storage_data/
+
+# Node / Next.js Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+npm-debug.log*
+
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
